@@ -6,7 +6,7 @@ Open Source Contributor | MERN Stack | DSA in Java
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Learning+Building+Contributing;Passionate+About+Open+Source;GSoC+2027+Journey" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Learning+Building+Contributing;Passionate+About+Open+Source;" />
 </p>
 
 ---
