@@ -38,12 +38,12 @@ Open Source Contributor | MERN Stack | DSA in Java
 -->
 --- 
 
-## 🌍 Open Source Journey
+<!-- ## 🌍 Open Source Journey
 
 - Exploring FOSSASIA and Sugar Labs.
 - Learning collaborative development workflows.
 - Contributing to open-source communities.
-- Improving my problem-solving and development skills.
+- Improving my problem-solving and development skills. -->
 
 ---
 
